@@ -35,9 +35,26 @@ const Landing: React.FC = () => {
         />
       </div>
 
-      <div style={{ position: "relative", zIndex: 1 }}>
+      <div
+        style={{
+          position: "fixed",   // o "absolute" si ya tienes un padre relativo
+          top: 0,
+          left: 0,
+          width: "100vw",
+          height: "100vh",
+          display: "flex",
+          justifyContent: "center",  // centra horizontal
+          alignItems: "center",      // centra vertical ← esto faltaba
+          zIndex: 1,
+        }}        // respira en pantallas pequeñas
+      >
         <div className="neon-logo">
-          <NameLogo style={{ width: 520, height: "auto" }} />
+          <NameLogo
+            style={{
+              width: "min(520px, 90vw)",  // ← la clave del responsive
+              height: "=min(200px, 30vh)", // ajusta la altura proporcionalmente
+            }}
+          />
         </div>
       </div>
     </div>
