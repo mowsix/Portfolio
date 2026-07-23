@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from "react";
+import React, { useState } from "react";
 import { GridScan } from "../GridScan";
 import NameLogo from "../Name/NameLogo";
 import { useLanguage } from "../../context/LanguageContext";
@@ -9,19 +9,7 @@ import "./Hero.css";
 const Hero: React.FC = () => {
   const { lang } = useLanguage();
   const t = content[lang];
-  const [roleIndex, setRoleIndex] = useState(0);
   const [photoFound, setPhotoFound] = useState(true);
-
-  useEffect(() => {
-    setRoleIndex(0);
-  }, [lang]);
-
-  useEffect(() => {
-    const id = window.setInterval(() => {
-      setRoleIndex((i) => (i + 1) % t.hero.roles.length);
-    }, 2600);
-    return () => window.clearInterval(id);
-  }, [t.hero.roles.length]);
 
   const scrollTo = (id: string) => {
     document.getElementById(id)?.scrollIntoView({ behavior: "smooth", block: "start" });
@@ -51,9 +39,13 @@ const Hero: React.FC = () => {
           <span className="hero__kicker">{t.hero.kicker}</span>
           <NameLogo className="hero__logo" style={{ width: "min(520px, 100%)", height: "auto" }} />
 
-          <p className="hero__role" key={roleIndex}>
-            <span className="hero__role-fade">{t.hero.roles[roleIndex]}</span>
-          </p>
+          <div className="hero__roles">
+            {t.hero.roles.map((role) => (
+              <span className="hero__role-pill" key={role}>
+                {role}
+              </span>
+            ))}
+          </div>
 
           <div className="hero__location">
             <PinIcon />
@@ -103,8 +95,11 @@ const Hero: React.FC = () => {
         </div>
       </div>
 
-      <button className="hero__scroll" onClick={() => scrollTo("about")}>
-        {t.hero.scrollHint}
+      <button
+        className="hero__scroll"
+        onClick={() => scrollTo("about")}
+        aria-label={t.hero.scrollHint}
+      >
         <ChevronDownIcon />
       </button>
     </section>

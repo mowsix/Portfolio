@@ -9,6 +9,7 @@ const sections = [
   { id: "experience", key: "experience" as const },
   { id: "education", key: "education" as const },
   { id: "skills", key: "skills" as const },
+  { id: "projects", key: "projects" as const },
   { id: "contact", key: "contact" as const },
 ];
 

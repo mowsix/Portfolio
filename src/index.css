@@ -26,6 +26,10 @@ body {
   min-width: 320px;
   min-height: 100vh;
   background-color: #06040c;
+  background-image:
+    radial-gradient(ellipse 80% 50% at 15% 0%, rgba(124, 92, 255, 0.16), transparent 60%),
+    radial-gradient(ellipse 60% 40% at 100% 20%, rgba(255, 159, 252, 0.1), transparent 60%);
+  background-attachment: fixed;
   overflow-x: hidden;
 }
 

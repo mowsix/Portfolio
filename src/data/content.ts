@@ -19,6 +19,13 @@ export type LanguageSkill = {
   level: string;
 };
 
+export type Project = {
+  title: string;
+  description: string;
+  link: string;
+  tags: string[];
+};
+
 export type SiteContent = {
   meta: {
     title: string;
@@ -28,6 +35,7 @@ export type SiteContent = {
     experience: string;
     education: string;
     skills: string;
+    projects: string;
     contact: string;
   };
   hero: {
@@ -58,6 +66,11 @@ export type SiteContent = {
     title: string;
     groups: { label: string; items: string[] }[];
   };
+  projects: {
+    title: string;
+    subtitle: string;
+    items: Project[];
+  };
   contact: {
     title: string;
     text: string;
@@ -76,6 +89,7 @@ const es: SiteContent = {
     experience: "Experiencia",
     education: "Educación",
     skills: "Habilidades",
+    projects: "Proyectos",
     contact: "Contacto",
   },
   hero: {
@@ -221,6 +235,40 @@ const es: SiteContent = {
       },
     ],
   },
+  projects: {
+    title: "Proyectos",
+    subtitle: "Una selección de trabajos y proyectos en los que he estado involucrado.",
+    items: [
+      {
+        title: "Automatización ETL & RPA en Databricks",
+        description:
+          "Procesos ETL y automatizaciones (RPA) sobre Databricks para optimizar flujos de trabajo internos en ISA, con tableros de seguimiento en Power BI.",
+        link: "#",
+        tags: ["Databricks", "RPA", "Power BI"],
+      },
+      {
+        title: "Plataforma de evaluación de proveedores",
+        description:
+          "Liderazgo del backend de una plataforma de evaluación de proveedores bajo normativa ICONTEC, con API REST en Spring Boot (Java) y MySQL, en colaboración con el CTIC de la UPB.",
+        link: "#",
+        tags: ["Spring Boot", "Java", "MySQL"],
+      },
+      {
+        title: "Detección de emociones en video",
+        description:
+          "Modelo de machine learning para detección de emociones en video mediante técnicas de visión por computadora, aplicado como proyecto académico de IA.",
+        link: "#",
+        tags: ["Python", "Machine Learning", "Computer Vision"],
+      },
+      {
+        title: "Portal de visualización de datos IoT",
+        description:
+          "Portal de visualización de datos IoT para el campus universitario, con sensores en PlatformIO y un dashboard en tiempo real construido con Streamlit.",
+        link: "#",
+        tags: ["PlatformIO", "Streamlit", "IoT"],
+      },
+    ],
+  },
   contact: {
     title: "Contacto",
     text: "¿Tienes un proyecto en mente o quieres conversar? Escríbeme, con gusto respondo.",
@@ -239,6 +287,7 @@ const en: SiteContent = {
     experience: "Experience",
     education: "Education",
     skills: "Skills",
+    projects: "Projects",
     contact: "Contact",
   },
   hero: {
@@ -381,6 +430,40 @@ const en: SiteContent = {
       {
         label: "Automation & Others",
         items: ["SharePoint Framework", "Copilot Studio", "n8n", "Firebase", "Trello", "Godot"],
+      },
+    ],
+  },
+  projects: {
+    title: "Projects",
+    subtitle: "A selection of work and projects I've been involved in.",
+    items: [
+      {
+        title: "ETL & RPA Automation on Databricks",
+        description:
+          "ETL pipelines and RPA automations on Databricks to optimize internal workflows at ISA, with tracking dashboards built in Power BI.",
+        link: "#",
+        tags: ["Databricks", "RPA", "Power BI"],
+      },
+      {
+        title: "Supplier Evaluation Platform",
+        description:
+          "Led backend development of a supplier evaluation platform under ICONTEC regulation, with a REST API in Spring Boot (Java) and MySQL, in collaboration with UPB's CTIC.",
+        link: "#",
+        tags: ["Spring Boot", "Java", "MySQL"],
+      },
+      {
+        title: "Emotion Detection in Video",
+        description:
+          "Machine learning model for emotion detection in video using computer vision techniques, built as an AI academic project.",
+        link: "#",
+        tags: ["Python", "Machine Learning", "Computer Vision"],
+      },
+      {
+        title: "IoT Data Visualization Portal",
+        description:
+          "IoT data visualization portal for the university campus, with PlatformIO-based sensors and a real-time dashboard built with Streamlit.",
+        link: "#",
+        tags: ["PlatformIO", "Streamlit", "IoT"],
       },
     ],
   },

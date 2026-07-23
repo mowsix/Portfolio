@@ -41,3 +41,10 @@ export const ChevronDownIcon: React.FC<IconProps> = (props) => (
     <path d="m6 9 6 6 6-6" />
   </svg>
 );
+
+export const ExternalLinkIcon: React.FC<IconProps> = (props) => (
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" {...props}>
+    <path d="M7 17 17 7" />
+    <path d="M8 7h9v9" />
+  </svg>
+);
