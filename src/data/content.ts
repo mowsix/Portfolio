@@ -201,7 +201,7 @@ const es: SiteContent = {
     ],
     languagesTitle: "Idiomas",
     languages: [
-      { name: "Español", level: "C1" },
+      { name: "Español", level: "Nativo" },
       { name: "Inglés", level: "B2" },
       { name: "Alemán", level: "B1" },
     ],
@@ -239,33 +239,56 @@ const es: SiteContent = {
     title: "Proyectos",
     subtitle: "Una selección de trabajos y proyectos en los que he estado involucrado.",
     items: [
+
       {
-        title: "Automatización ETL & RPA en Databricks",
+        title: "Mineria Descriptiva: Clustering sobre musica y salud mental",
+        description:
+          "modelo descriptivo tipo clustering para segmentar perfiles de usuarios según sus hábitos de escucha, géneros musicales preferidos y niveles autopercibidos de salud mental.",
+        link: "https://mineria-tau.vercel.app/",
+        tags: [ "Python","Pandas","Matplotlib","ydata-profiling", "React", "Typescript"],
+      },
+      {
+        title: "Plataforma de Teoría y Documentación sobre Mineria de Datos",
+        description:
+          "Cheat notebook cells para aprender y practicar minería de datos (Descriptiva y Predictiva) con diferentes metodos con Python, y diversas librerias, con un frontend en React y TypeScript.",
+        link: "https://mineria-tau.vercel.app/",
+        tags: [ "Python","Pandas","Matplotlib","ydata-profiling", "React", "Typescript"],
+      },
+      {
+        title: "Detección de emociones en video",
+        description:
+          "Modelo de machine learning para detección de emociones en video mediante técnicas de visión por computadora, aplicado como proyecto académico de IA.",
+        link: "https://drive.google.com/file/d/16jgxSFztj9g5T6OS_sZDS4o-EceaEUIl/view?usp=sharing",
+        tags: ["Python", "Machine Learning", "Computer Vision", "MLops"],
+      },
+      {
+        title: "Espacio virtual 3D artistico",
+        description:
+          "Espacio virtual 3D, construido con estudiantes de Licenciatura en Artes plasticas sobre el papel de la IA en la experiencia de una obra, con un diseño artistico y minimalista, construido con React, Three.js y Vite, desplegado en Vercel.",
+        link: "https://belen-brown.vercel.app/",
+        tags: [ "Typescript","React","Claude Design", "vite", "vercel"],
+      },
+      {
+        title: "Automatización ETL & RPA en Databricks (Privado)",
         description:
           "Procesos ETL y automatizaciones (RPA) sobre Databricks para optimizar flujos de trabajo internos en ISA, con tableros de seguimiento en Power BI.",
         link: "#",
         tags: ["Databricks", "RPA", "Power BI"],
       },
       {
-        title: "Plataforma de evaluación de proveedores",
+        title: "Plataforma de evaluación de proveedores (Privado)",
         description:
           "Liderazgo del backend de una plataforma de evaluación de proveedores bajo normativa ICONTEC, con API REST en Spring Boot (Java) y MySQL, en colaboración con el CTIC de la UPB.",
         link: "#",
         tags: ["Spring Boot", "Java", "MySQL"],
       },
+    
       {
-        title: "Detección de emociones en video",
-        description:
-          "Modelo de machine learning para detección de emociones en video mediante técnicas de visión por computadora, aplicado como proyecto académico de IA.",
-        link: "#",
-        tags: ["Python", "Machine Learning", "Computer Vision"],
-      },
-      {
-        title: "Portal de visualización de datos IoT",
+        title: "Portal de visualización de datos IoT (Privado)",
         description:
           "Portal de visualización de datos IoT para el campus universitario, con sensores en PlatformIO y un dashboard en tiempo real construido con Streamlit.",
         link: "#",
-        tags: ["PlatformIO", "Streamlit", "IoT"],
+        tags: ["PlatformIO", "Streamlit", "IoT", "AWS", "Docker", "Python"]
       },
     ],
   },
@@ -275,8 +298,8 @@ const es: SiteContent = {
     email: "santiagoxgallego@gmail.com",
   },
   footer: {
-    rights: "Todos los derechos reservados.",
-    builtWith: "Hecho con React, Three.js y mucho café.",
+    rights: "Contactame si quiers trabajar conmigo",
+    builtWith: "Hecho con React, Three.js y Typescript",
   },
 };
 
@@ -399,7 +422,7 @@ const en: SiteContent = {
     ],
     languagesTitle: "Languages",
     languages: [
-      { name: "Spanish", level: "C1" },
+      { name: "Spanish", level: "Native" },
       { name: "English", level: "B2" },
       { name: "German", level: "B1" },
     ],
@@ -437,6 +460,7 @@ const en: SiteContent = {
     title: "Projects",
     subtitle: "A selection of work and projects I've been involved in.",
     items: [
+      
       {
         title: "ETL & RPA Automation on Databricks",
         description:
