@@ -184,7 +184,7 @@ const es: SiteContent = {
         degree: "Maestría en Ciencia de Datos e Inteligencia Artificial",
         school: "Universidad Pontificia Bolivariana",
         period: "Enero 2026 — Presente",
-        status: "En curso — Primer semestre",
+        status: "En curso",
       },
       {
         degree: "Ingeniería de Sistemas e Informática",
@@ -486,7 +486,7 @@ export const cvFiles: Record<"es" | "en", string> = {
 };
 
 export const socialLinks = {
-  linkedin: "#",
-  github: "#",
+  linkedin: "https://www.linkedin.com/in/santiago-gallego-henao-10026325a/",
+  github: "https://github.com/mowsix",
   email: "mailto:santiagoxgallego@gmail.com",
 };

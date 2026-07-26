@@ -50,16 +50,16 @@
 .hero__roles {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.6rem;
+  gap: 0.8rem;
 }
 
 .hero__role-pill {
-  font-size: 0.88rem;
+  font-size: 1rem;
   font-weight: 600;
   letter-spacing: 0.01em;
   color: rgba(244, 238, 252, 0.9);
   padding: 0.4rem 0.9rem;
-  border-radius: 999px;
+  border-radius: 9px;
   background: rgba(255, 159, 252, 0.07);
   border: 1px solid rgba(255, 159, 252, 0.28);
 }
@@ -69,12 +69,12 @@
   align-items: center;
   gap: 0.5rem;
   color: rgba(244, 238, 252, 0.65);
-  font-size: 0.95rem;
+  font-size: 1.3rem;
 }
 
 .hero__location svg {
-  width: 16px;
-  height: 16px;
+  width: 26px;
+  height: 26px;
   color: #ff9ffc;
 }
 
@@ -90,25 +90,24 @@
   align-items: center;
   gap: 0.55rem;
   padding: 0.75rem 1.4rem;
-  border-radius: 999px;
+  border-radius: 9px;
   font-size: 0.95rem;
   font-weight: 600;
   text-decoration: none;
   cursor: pointer;
-  border: 1px solid transparent;
   font-family: inherit;
   transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
 }
 
 .hero__btn--primary {
   background: linear-gradient(135deg, #ff9ffc, #7c5cff);
-  color: #0a0510;
-  box-shadow: 0 0 24px rgba(255, 159, 252, 0.35);
+  color: #ffffff;
+  box-shadow: 0 0 24px rgba(255, 255, 255, 0.35);
 }
 
 .hero__btn--primary:hover {
   transform: translateY(-2px);
-  box-shadow: 0 6px 30px rgba(255, 159, 252, 0.5);
+  box-shadow: 0 6px 30px rgb(228, 3, 221);
 }
 
 .hero__btn--ghost {
@@ -233,7 +232,7 @@
   50% { transform: translateY(4px); }
 }
 
-@media (max-width: 860px) {
+@media (max-width: 960px) {
   .hero__content {
     grid-template-columns: 1fr;
     text-align: center;

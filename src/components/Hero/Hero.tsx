@@ -37,7 +37,7 @@ const Hero: React.FC = () => {
       <div className="hero__content">
         <div className="hero__text">
           <span className="hero__kicker">{t.hero.kicker}</span>
-          <NameLogo className="hero__logo" style={{ width: "min(520px, 100%)", height: "auto" }} />
+          <NameLogo className="hero__logo" style={{ width: "min(920px, 100%)", height: "auto" }} />
 
           <div className="hero__roles">
             {t.hero.roles.map((role) => (
@@ -76,7 +76,7 @@ const Hero: React.FC = () => {
               {photoFound ? (
                 <img
                   className="hero__photo-img"
-                  src="/profile.jpg"
+                  src="/profile.png"
                   alt={t.hero.photoAlt}
                   onError={() => setPhotoFound(false)}
                 />

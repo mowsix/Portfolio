@@ -33,7 +33,7 @@ const Navbar: React.FC = () => {
           scrollTo("top");
         }}
       >
-        Santiago <span>Gallego</span>
+        Santiago <span>Gallego</span> Henao
       </a>
 
       <nav className={`navbar__links ${open ? "open" : ""}`}>

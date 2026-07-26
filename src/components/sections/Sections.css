@@ -26,7 +26,7 @@
   top: 8%;
   width: 4px;
   height: 84%;
-  border-radius: 999px;
+  border-radius: 9px;
   background: linear-gradient(180deg, #ff9ffc, #7c5cff);
   box-shadow: 0 0 14px rgba(255, 159, 252, 0.65);
 }
@@ -58,7 +58,7 @@
 .timeline__item {
   position: relative;
   padding: 1.75rem 1.75rem 1.75rem 2rem;
-  border-radius: 18px;
+  border-radius: 9px;
   background: rgba(255, 255, 255, 0.05);
   border: 1px solid rgba(255, 159, 252, 0.2);
   border-left: 3px solid #ff9ffc;
@@ -95,7 +95,7 @@
 }
 
 .timeline__period {
-  font-size: 0.85rem;
+  font-size: 0.9rem;
   color: rgba(244, 238, 252, 0.55);
   white-space: nowrap;
 }
@@ -117,9 +117,9 @@
 }
 
 .tag {
-  font-size: 0.78rem;
+  font-size: 0.9rem;
   padding: 0.3rem 0.7rem;
-  border-radius: 999px;
+  border-radius: 9px;
   background: rgba(124, 92, 255, 0.12);
   border: 1px solid rgba(124, 92, 255, 0.35);
   color: rgba(244, 238, 252, 0.85);
@@ -135,7 +135,7 @@
 
 .edu-card {
   padding: 1.5rem;
-  border-radius: 16px;
+  border-radius: 9px;
   background: rgba(255, 255, 255, 0.05);
   border: 1px solid rgba(255, 159, 252, 0.2);
   box-shadow: 0 16px 40px -28px rgba(0, 0, 0, 0.7);
@@ -163,12 +163,12 @@
 .edu-card .status {
   display: inline-block;
   margin-top: 0.6rem;
-  font-size: 0.75rem;
+  font-size: 0.8rem;
   color: #ff9ffc;
   background: rgba(255, 159, 252, 0.1);
   border: 1px solid rgba(255, 159, 252, 0.3);
   padding: 0.2rem 0.6rem;
-  border-radius: 999px;
+  border-radius: 9px;
 }
 
 .lang-grid {
@@ -180,7 +180,7 @@
 .lang-card {
   flex: 1 1 140px;
   padding: 1rem 1.25rem;
-  border-radius: 14px;
+  border-radius: 9px;
   background: rgba(255, 255, 255, 0.05);
   border: 1px solid rgba(124, 92, 255, 0.3);
   display: flex;
@@ -208,7 +208,7 @@
 
 .skills-group {
   padding: 1.5rem;
-  border-radius: 16px;
+  border-radius: 9px;
   background: rgba(255, 255, 255, 0.05);
   border: 1px solid rgba(255, 159, 252, 0.18);
   box-shadow: 0 16px 40px -28px rgba(0, 0, 0, 0.7);
