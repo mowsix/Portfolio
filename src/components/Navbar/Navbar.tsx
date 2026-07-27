@@ -33,7 +33,7 @@ const Navbar: React.FC = () => {
           scrollTo("top");
         }}
       >
-        Santiago <span>Gallego</span> Henao
+        Santiago <span>Gallego </span> Henao
       </a>
 
       <nav className={`navbar__links ${open ? "open" : ""}`}>
@@ -42,6 +42,19 @@ const Navbar: React.FC = () => {
             {t.nav[s.key]}
           </button>
         ))}
+
+        {/* Redes visibles dentro del menú desplegable solo en móvil */}
+        <div className="navbar__social-mobile">
+          <a href={socialLinks.linkedin} target="_blank" rel="noreferrer noopener" aria-label="LinkedIn">
+            <LinkedInIcon />
+          </a>
+          <a href={socialLinks.github} target="_blank" rel="noreferrer noopener" aria-label="GitHub">
+            <GitHubIcon />
+          </a>
+          <a href={socialLinks.email} aria-label="Email">
+            <MailIcon />
+          </a>
+        </div>
       </nav>
 
       <div className="navbar__actions">
@@ -54,6 +67,7 @@ const Navbar: React.FC = () => {
           </button>
         </div>
 
+        {/* Redes en la barra principal (escritorio) */}
         <div className="navbar__social">
           <a href={socialLinks.linkedin} target="_blank" rel="noreferrer noopener" aria-label="LinkedIn">
             <LinkedInIcon />

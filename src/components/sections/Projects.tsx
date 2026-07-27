@@ -16,14 +16,18 @@ const Projects: React.FC = () => {
 
       <div className="projects-grid">
         {t.projects.items.map((project) => {
-          const hasLink = Boolean(project.link) && project.link !== "#";
+          const hasLink = Boolean(project.link) && project.link.trim() !== "" && project.link !== "#";
+          
           const cardBody = (
             <>
               <div className="project-card__head">
                 <h3>{project.title}</h3>
-                <span className="project-card__icon">
-                  <ExternalLinkIcon />
-                </span>
+                
+                {hasLink && (
+                  <span className="project-card__icon">
+                    <ExternalLinkIcon />
+                  </span>
+                )}
               </div>
               <p>{project.description}</p>
               <div className="tag-row">

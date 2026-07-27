@@ -211,27 +211,29 @@ const es: SiteContent = {
     groups: [
       {
         label: "Datos & IA",
-        items: ["Python", "Machine Learning", "MLOps", "Databricks", "Weka", "KNIME"],
+        items: ["Python",  "Databricks","Machine Learning", "MLOps", "Weka", "KNIME", "Numpy", "Pandas", "Matplotlib",
+          "Scikit-learn", "XGBoost","PyTorch", "TensorFlow", "Streamlit", "Copilot Studio"
+        ],
       },
       {
         label: "Backend & Lenguajes",
-        items: ["Node.js", "Java", "Spring Boot", "Kotlin", "TypeScript"],
+        items: ["Node.js", "Java", "Spring Boot", "Kotlin", "TypeScript", "SQL", "NoSQL", "REST APIs", "Firebase","MongoDB"],
       },
       {
         label: "Frontend",
-        items: ["React", "Angular", "UI/UX & Web Design"],
+        items: ["React", "Angular", "UI/UX & Web Design", "Figma", "Claude Design", "Three.js", "Vite"],
       },
       {
         label: "Cloud & DevOps",
-        items: ["AWS", "Azure", "Terraform", "Docker", "Linux", "Git"],
+        items: ["AWS", "Azure", "Terraform", "Docker", "Linux", "Git", "Firebase", "GoogleCloud"],
       },
       {
         label: "Datos & BI",
-        items: ["Power BI", "Tableau", "Excel/VBA", "Oracle"],
+        items: ["Power BI", "Tableau", "Excel/VBA", "Oracle", "Power Query", "Fabric"],
       },
       {
         label: "Automatización & Otros",
-        items: ["SharePoint Framework", "Copilot Studio", "n8n", "Firebase", "Trello", "Godot"],
+        items: ["SharePoint Framework", "Power Automate", "n8n", "Firebase", "Trello", "Godot"],
       },
     ],
   },
@@ -239,56 +241,54 @@ const es: SiteContent = {
     title: "Proyectos",
     subtitle: "Una selección de trabajos y proyectos en los que he estado involucrado.",
     items: [
-
       {
-        title: "Mineria Descriptiva: Clustering sobre musica y salud mental",
+        title: "Minería Descriptiva: Clustering sobre música y salud mental",
         description:
-          "modelo descriptivo tipo clustering para segmentar perfiles de usuarios según sus hábitos de escucha, géneros musicales preferidos y niveles autopercibidos de salud mental.",
+          "Modelo descriptivo tipo clustering para segmentar perfiles de usuarios según sus hábitos de escucha, géneros musicales preferidos y niveles autopercibidos de salud mental.",
         link: "https://mineria-tau.vercel.app/",
-        tags: [ "Python","Pandas","Matplotlib","ydata-profiling", "React", "Typescript"],
+        tags: ["Python", "Pandas", "Matplotlib", "ydata-profiling", "React", "TypeScript"],
       },
       {
-        title: "Plataforma de Teoría y Documentación sobre Mineria de Datos",
+        title: "Plataforma de Teoría y Documentación sobre Minería de Datos",
         description:
-          "Cheat notebook cells para aprender y practicar minería de datos (Descriptiva y Predictiva) con diferentes metodos con Python, y diversas librerias, con un frontend en React y TypeScript.",
+          "Notebooks interactivos y snippets para aprender y practicar minería de datos (descriptiva y predictiva) con diferentes métodos en Python y diversas librerías, con un frontend en React y TypeScript.",
         link: "https://mineria-tau.vercel.app/",
-        tags: [ "Python","Pandas","Matplotlib","ydata-profiling", "React", "Typescript"],
+        tags: ["Python", "Pandas", "Matplotlib", "ydata-profiling", "React", "TypeScript"],
       },
       {
         title: "Detección de emociones en video",
         description:
           "Modelo de machine learning para detección de emociones en video mediante técnicas de visión por computadora, aplicado como proyecto académico de IA.",
         link: "https://drive.google.com/file/d/16jgxSFztj9g5T6OS_sZDS4o-EceaEUIl/view?usp=sharing",
-        tags: ["Python", "Machine Learning", "Computer Vision", "MLops"],
+        tags: ["Python", "Machine Learning", "Computer Vision", "MLOps"],
       },
       {
-        title: "Espacio virtual 3D artistico",
+        title: "Espacio virtual 3D artístico",
         description:
-          "Espacio virtual 3D, construido con estudiantes de Licenciatura en Artes plasticas sobre el papel de la IA en la experiencia de una obra, con un diseño artistico y minimalista, construido con React, Three.js y Vite, desplegado en Vercel.",
+          "Espacio virtual 3D construido junto a estudiantes de Licenciatura en Artes Plásticas sobre el papel de la IA en la experiencia de una obra. Cuenta con un diseño artístico y minimalista desarrollado con React, Three.js y Vite, desplegado en Vercel.",
         link: "https://belen-brown.vercel.app/",
-        tags: [ "Typescript","React","Claude Design", "vite", "vercel"],
+        tags: ["TypeScript", "React", "Three.js", "Vite", "Vercel"],
       },
       {
         title: "Automatización ETL & RPA en Databricks (Privado)",
         description:
-          "Procesos ETL y automatizaciones (RPA) sobre Databricks para optimizar flujos de trabajo internos en ISA, con tableros de seguimiento en Power BI.",
-        link: "#",
-        tags: ["Databricks", "RPA", "Power BI"],
+          "Procesos ETL y automatizaciones (RPA) sobre Databricks para optimizar flujos de trabajo internos, complementados con tableros de seguimiento en Power BI.",
+        link: "",
+        tags: ["Databricks", "RPA", "Power BI", "Python"],
       },
       {
         title: "Plataforma de evaluación de proveedores (Privado)",
         description:
-          "Liderazgo del backend de una plataforma de evaluación de proveedores bajo normativa ICONTEC, con API REST en Spring Boot (Java) y MySQL, en colaboración con el CTIC de la UPB.",
-        link: "#",
-        tags: ["Spring Boot", "Java", "MySQL"],
+          "Liderazgo del backend de una plataforma de evaluación de proveedores bajo normativa ICONTEC, con API REST en Spring Boot (Java) y MySQL.",
+        link: "",
+        tags: ["Spring Boot", "Java", "MySQL", "REST API"],
       },
-    
       {
         title: "Portal de visualización de datos IoT (Privado)",
         description:
-          "Portal de visualización de datos IoT para el campus universitario, con sensores en PlatformIO y un dashboard en tiempo real construido con Streamlit.",
-        link: "#",
-        tags: ["PlatformIO", "Streamlit", "IoT", "AWS", "Docker", "Python"]
+          "Portal de visualización de datos IoT para campus universitario, con captura de datos mediante sensores en PlatformIO y un dashboard en tiempo real construido con Streamlit.",
+        link: "",
+        tags: ["PlatformIO", "Streamlit", "IoT", "AWS", "Docker", "Python"],
       },
     ],
   },
@@ -432,27 +432,29 @@ const en: SiteContent = {
     groups: [
       {
         label: "Data & AI",
-        items: ["Python", "Machine Learning", "MLOps", "Databricks", "Weka", "KNIME"],
+        items: ["Python",  "Databricks","Machine Learning", "MLOps", "Weka", "KNIME", "Numpy", "Pandas", "Matplotlib",
+          "Scikit-learn", "XGBoost","PyTorch", "TensorFlow", "Streamlit", "Copilot Studio"
+        ],
       },
       {
         label: "Backend & Languages",
-        items: ["Node.js", "Java", "Spring Boot", "Kotlin", "TypeScript"],
+        items: ["Node.js", "Java", "Spring Boot", "Kotlin", "TypeScript", "SQL", "NoSQL", "REST APIs", "Firebase","MongoDB"],
       },
       {
         label: "Frontend",
-        items: ["React", "Angular", "UI/UX & Web Design"],
+        items: ["React", "Angular", "UI/UX & Web Design", "Figma", "Claude Design","Three.js", "Vite"],
       },
       {
         label: "Cloud & DevOps",
-        items: ["AWS", "Azure", "Terraform", "Docker", "Linux", "Git"],
+        items: ["AWS", "Azure", "Terraform", "Docker", "Linux", "Git", "Firebase", "GoogleCloud"],
       },
       {
         label: "Data & BI",
-        items: ["Power BI", "Tableau", "Excel/VBA", "Oracle"],
+        items: ["Power BI", "Tableau", "Excel/VBA", "Oracle","Power Query", "Fabric"],
       },
       {
         label: "Automation & Others",
-        items: ["SharePoint Framework", "Copilot Studio", "n8n", "Firebase", "Trello", "Godot"],
+        items: ["SharePoint Framework", "Power Automate", "n8n", "Firebase", "Trello", "Godot"],
       },
     ],
   },
@@ -460,34 +462,54 @@ const en: SiteContent = {
     title: "Projects",
     subtitle: "A selection of work and projects I've been involved in.",
     items: [
-      
       {
-        title: "ETL & RPA Automation on Databricks",
+        title: "Descriptive Data Mining: Clustering Music & Mental Health",
         description:
-          "ETL pipelines and RPA automations on Databricks to optimize internal workflows at ISA, with tracking dashboards built in Power BI.",
-        link: "#",
-        tags: ["Databricks", "RPA", "Power BI"],
+          "Descriptive clustering model designed to segment user profiles based on listening habits, preferred music genres, and self-perceived mental health levels.",
+        link: "https://mineria-tau.vercel.app/",
+        tags: ["Python", "Pandas", "Matplotlib", "ydata-profiling", "React", "TypeScript"],
       },
       {
-        title: "Supplier Evaluation Platform",
+        title: "Data Mining Theory & Documentation Platform",
         description:
-          "Led backend development of a supplier evaluation platform under ICONTEC regulation, with a REST API in Spring Boot (Java) and MySQL, in collaboration with UPB's CTIC.",
-        link: "#",
-        tags: ["Spring Boot", "Java", "MySQL"],
+          "Interactive notebooks and code snippets to learn and practice data mining (descriptive and predictive) using various Python techniques and libraries, built with a React and TypeScript frontend.",
+        link: "https://mineria-tau.vercel.app/",
+        tags: ["Python", "Pandas", "Matplotlib", "ydata-profiling", "React", "TypeScript"],
       },
       {
-        title: "Emotion Detection in Video",
+        title: "Video Emotion Detection",
         description:
-          "Machine learning model for emotion detection in video using computer vision techniques, built as an AI academic project.",
-        link: "#",
-        tags: ["Python", "Machine Learning", "Computer Vision"],
+          "Machine learning model for emotion detection in video using computer vision techniques, developed as an academic AI project.",
+        link: "https://drive.google.com/file/d/16jgxSFztj9g5T6OS_sZDS4o-EceaEUIl/view?usp=sharing",
+        tags: ["Python", "Machine Learning", "Computer Vision", "MLOps"],
       },
       {
-        title: "IoT Data Visualization Portal",
+        title: "Artistic 3D Virtual Space",
         description:
-          "IoT data visualization portal for the university campus, with PlatformIO-based sensors and a real-time dashboard built with Streamlit.",
-        link: "#",
-        tags: ["PlatformIO", "Streamlit", "IoT"],
+          "3D virtual space developed with Fine Arts students exploring the role of AI in the artwork experience. Features a minimalist artistic design built with React, Three.js, and Vite, deployed on Vercel.",
+        link: "https://belen-brown.vercel.app/",
+        tags: ["TypeScript", "React", "Three.js", "Vite", "Vercel"],
+      },
+      {
+        title: "ETL & RPA Automation on Databricks (Private)",
+        description:
+          "ETL processes and RPA automations built on Databricks to optimize internal workflows, integrated with tracking dashboards in Power BI.",
+        link: "",
+        tags: ["Databricks", "RPA", "Power BI", "Python"],
+      },
+      {
+        title: "Vendor Evaluation Platform (Private)",
+        description:
+          "Backend lead for a vendor evaluation platform compliant with ICONTEC standards, featuring a REST API built with Spring Boot (Java) and MySQL.",
+        link: "",
+        tags: ["Spring Boot", "Java", "MySQL", "REST API"],
+      },
+      {
+        title: "IoT Data Visualization Portal (Private)",
+        description:
+          "IoT data visualization portal for a university campus, integrating PlatformIO sensors with a real-time dashboard built using Streamlit.",
+        link: "",
+        tags: ["PlatformIO", "Streamlit", "IoT", "AWS", "Docker", "Python"],
       },
     ],
   },
